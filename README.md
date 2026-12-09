@@ -40,3 +40,7 @@ Then open `http://127.0.0.1:8000`. The header buttons switch language. `?lang=zh
 ## Built with Grok Build
 
 This mockup was built with Grok Build agents.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
